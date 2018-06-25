@@ -12,3 +12,6 @@ After compilation provide user name as -->  **./main -u username**
 Default username is NULL  and game is saved as **.data** file.
 
 
+When game starts there are two terminal windows, first game itself and second one to provide terminal(arrow keys) to the game as commands.
+
+Other commands are to be given from the main game window itself!!. :P
